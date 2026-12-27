@@ -1,3 +1,4 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
 # Power of Yet Poster Maker
 
 Create a crisp, framable growth mindset and mental health wall poster right in your browser—no design software required. **Power of Yet Poster Maker** lets teachers, school counselors, therapists, and parents customize the classic *"The Power of YET"* staggered-bar reframing poster, switch between curated presets and print themes in real time, and export a 100% vector PDF in **US Letter** or **A4**.
